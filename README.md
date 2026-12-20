@@ -8,10 +8,11 @@ Presentations I give on AI, by Sagarika Chakraborty, Technical Lead Software Eng
 
 **Topic in one line:** How AI is changing my own field, software engineering, from typing every line of code to directing and checking an AI coding agent.
 
-**Slides (6-slide PDF, opens without signing in):**
-https://github.com/sagarikachakrabortyrai2027-hue/ai-talks/blob/main/How-AI-is-changing-software-engineering.pdf
+**Slides (6 slides):**
+- Slide deck in the repository: [slides.md](https://github.com/sagarikachakrabortyrai2027-hue/ai-talks/blob/main/slides.md) (Marp format; each `---` starts a new slide)
+- Designed PDF version: https://github.com/sagarikachakrabortyrai2027-hue/ai-talks/blob/main/How-AI-is-changing-software-engineering.pdf
 
-The full text of every slide is below, so the talk can be read even where the PDF does not open.
+Both links open without signing in. The full text of every slide is below, so the talk can be read even where the PDF does not open.
 
 ---
 
